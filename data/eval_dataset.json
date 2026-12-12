@@ -1,0 +1,318 @@
+[
+  {
+    "id": "Q01",
+    "condition": "direct_factual",
+    "query": "What is the minimum GPA required to keep a Third-Class Merit Scholarship?",
+    "expected_source": "03_scholarships_and_tuition.md",
+    "expected_section": "Undergraduate Scholarship Tiers",
+    "expected_keywords": [
+      "3.00",
+      "70%"
+    ]
+  },
+  {
+    "id": "Q02",
+    "condition": "direct_factual",
+    "query": "How many working days do I have to submit a formal Grade Appeal Form to the Registrar?",
+    "expected_source": "02_exam_grading_and_appeals.md",
+    "expected_section": "Grade Appeal Procedure",
+    "expected_keywords": [
+      "10 working days",
+      "Office of the Registrar"
+    ]
+  },
+  {
+    "id": "Q03",
+    "condition": "direct_factual",
+    "query": "What is the minimum attendance percentage required to sit for the final exam?",
+    "expected_source": "01_academic_calendar_and_enrollment.md",
+    "expected_section": "Attendance Policy",
+    "expected_keywords": [
+      "75%",
+      "25%"
+    ]
+  },
+  {
+    "id": "Q04",
+    "condition": "direct_factual",
+    "query": "What are the quiet hours in student dormitories on weekdays and weekends?",
+    "expected_source": "04_campus_dormitory_handbook.md",
+    "expected_section": "Dormitory Access and Quiet Hours",
+    "expected_keywords": [
+      "23:00",
+      "07:00",
+      "00:00",
+      "08:00"
+    ]
+  },
+  {
+    "id": "Q05",
+    "condition": "direct_factual",
+    "query": "How many printed books can an undergraduate borrow from the library and for how long?",
+    "expected_source": "06_library_it_and_international_services.md",
+    "expected_section": "University Library Hours and Borrowing Rules",
+    "expected_keywords": [
+      "15",
+      "30 days"
+    ]
+  },
+  {
+    "id": "Q06",
+    "condition": "direct_factual",
+    "query": "What score range corresponds to an A- grade and how many grade points is it?",
+    "expected_source": "02_exam_grading_and_appeals.md",
+    "expected_section": "Official Grading Scale",
+    "expected_keywords": [
+      "85",
+      "89",
+      "3.7"
+    ]
+  },
+  {
+    "id": "Q07",
+    "condition": "exact_codes_and_ids",
+    "query": "What are the prerequisites for OPT-201?",
+    "expected_source": "05_course_catalog_engineering.md",
+    "expected_section": "OPT-201: Fundamentals of Optoelectronic Information Science (3 Credits)",
+    "expected_keywords": [
+      "Calculus I",
+      "College Physics I"
+    ]
+  },
+  {
+    "id": "Q08",
+    "condition": "exact_codes_and_ids",
+    "query": "What HSK level is CHIN-101 aligned with and how many characters does it teach?",
+    "expected_source": "05_course_catalog_engineering.md",
+    "expected_section": "CHIN-101: Elementary Chinese I (4 Credits)",
+    "expected_keywords": [
+      "300",
+      "HSK Level 1"
+    ]
+  },
+  {
+    "id": "Q09",
+    "condition": "exact_codes_and_ids",
+    "query": "What is the grading breakdown for MATH-102?",
+    "expected_source": "05_course_catalog_engineering.md",
+    "expected_section": "MATH-102: Linear Algebra (3 Credits)",
+    "expected_keywords": [
+      "20%",
+      "30%",
+      "50%"
+    ]
+  },
+  {
+    "id": "Q10",
+    "condition": "exact_codes_and_ids",
+    "query": "In CS-105, is there a mandatory lab session and what percentage is the course project?",
+    "expected_source": "05_course_catalog_engineering.md",
+    "expected_section": "CS-105: Introduction to Programming in Python (4 Credits)",
+    "expected_keywords": [
+      "2-hour",
+      "20%"
+    ]
+  },
+  {
+    "id": "Q11",
+    "condition": "exact_codes_and_ids",
+    "query": "According to policy FIN-SCHOL-2026-03, what is the Fall tuition payment deadline?",
+    "expected_source": "03_scholarships_and_tuition.md",
+    "expected_section": "Tuition Payment Deadlines",
+    "expected_keywords": [
+      "September 10"
+    ]
+  },
+  {
+    "id": "Q12",
+    "condition": "exact_codes_and_ids",
+    "query": "How do I log in to the Campus-Edu network and where is it-support@university.edu located?",
+    "expected_source": "06_library_it_and_international_services.md",
+    "expected_section": "Campus Wi-Fi and IT Helpdesk",
+    "expected_keywords": [
+      "Student ID",
+      "Building B, Room 104"
+    ]
+  },
+  {
+    "id": "Q13",
+    "condition": "exact_codes_and_ids",
+    "query": "Under REG-EXAM-2026-02, what happens if I arrive more than 30 minutes late to an exam?",
+    "expected_source": "02_exam_grading_and_appeals.md",
+    "expected_section": "Examination Conduct and Identification",
+    "expected_keywords": [
+      "30 minutes",
+      "denial of entry"
+    ]
+  },
+  {
+    "id": "Q14",
+    "condition": "terse_and_informal",
+    "query": "ISO permit renewal deadline",
+    "expected_source": "06_library_it_and_international_services.md",
+    "expected_section": "International Student Visa and Residence Permit Support",
+    "expected_keywords": [
+      "30 days",
+      "International Student Office"
+    ]
+  },
+  {
+    "id": "Q15",
+    "condition": "terse_and_informal",
+    "query": "rice cooker or hot pot in dorm allowed?",
+    "expected_source": "04_campus_dormitory_handbook.md",
+    "expected_section": "Electrical Safety and Prohibited Appliances",
+    "expected_keywords": [
+      "prohibited",
+      "rice cookers"
+    ]
+  },
+  {
+    "id": "Q16",
+    "condition": "terse_and_informal",
+    "query": "fail core class how many retakes allowed",
+    "expected_source": "02_exam_grading_and_appeals.md",
+    "expected_section": "Make-Up Examinations and Retakes",
+    "expected_keywords": [
+      "two retakes",
+      "Academic Review Board"
+    ]
+  },
+  {
+    "id": "Q17",
+    "condition": "terse_and_informal",
+    "query": "add drop deadline fall 2026",
+    "expected_source": "01_academic_calendar_and_enrollment.md",
+    "expected_section": "Fall 2026 Semester Key Dates",
+    "expected_keywords": [
+      "September 14",
+      "17:00"
+    ]
+  },
+  {
+    "id": "Q18",
+    "condition": "terse_and_informal",
+    "query": "late tuition fee penalty",
+    "expected_source": "03_scholarships_and_tuition.md",
+    "expected_section": "Tuition Payment Deadlines",
+    "expected_keywords": [
+      "2%",
+      "monthly"
+    ]
+  },
+  {
+    "id": "Q19",
+    "condition": "terse_and_informal",
+    "query": "library hours finals week",
+    "expected_source": "06_library_it_and_international_services.md",
+    "expected_section": "University Library Hours and Borrowing Rules",
+    "expected_keywords": [
+      "00:00",
+      "Final Examination"
+    ]
+  },
+  {
+    "id": "Q20",
+    "condition": "terse_and_informal",
+    "query": "dorm water leak repair time",
+    "expected_source": "04_campus_dormitory_handbook.md",
+    "expected_section": "Maintenance Requests and Utilities",
+    "expected_keywords": [
+      "4 hours",
+      "48 hours"
+    ]
+  },
+  {
+    "id": "Q21",
+    "condition": "cross_section_disambiguation",
+    "query": "What cumulative GPA do I need to petition to take 25 credits in a semester?",
+    "expected_source": "01_academic_calendar_and_enrollment.md",
+    "expected_section": "Credit Load and Course Registration Rules",
+    "expected_keywords": [
+      "3.50",
+      "25 credits"
+    ]
+  },
+  {
+    "id": "Q22",
+    "condition": "cross_section_disambiguation",
+    "query": "What happens if my scholarship GPA drops 0.15 points below my tier requirement?",
+    "expected_source": "03_scholarships_and_tuition.md",
+    "expected_section": "Annual Scholarship Review",
+    "expected_keywords": [
+      "0.20",
+      "Scholarship Probation"
+    ]
+  },
+  {
+    "id": "Q23",
+    "condition": "cross_section_disambiguation",
+    "query": "Within how many hours must I apply for a make-up exam if I miss a final due to medical emergency?",
+    "expected_source": "02_exam_grading_and_appeals.md",
+    "expected_section": "Make-Up Examinations and Retakes",
+    "expected_keywords": [
+      "72 hours"
+    ]
+  },
+  {
+    "id": "Q24",
+    "condition": "cross_section_disambiguation",
+    "query": "What is the maximum wattage allowed for a personal electric kettle in a dormitory room?",
+    "expected_source": "04_campus_dormitory_handbook.md",
+    "expected_section": "Electrical Safety and Prohibited Appliances",
+    "expected_keywords": [
+      "800W"
+    ]
+  },
+  {
+    "id": "Q25",
+    "condition": "cross_section_disambiguation",
+    "query": "When does Spring 2027 semester registration open and when do Spring classes start?",
+    "expected_source": "01_academic_calendar_and_enrollment.md",
+    "expected_section": "Spring 2027 Semester Key Dates",
+    "expected_keywords": [
+      "February 22",
+      "February 25"
+    ]
+  },
+  {
+    "id": "Q26",
+    "condition": "out_of_domain",
+    "query": "What is the university policy on parking drones on campus?",
+    "expected_source": null,
+    "expected_section": null,
+    "expected_keywords": []
+  },
+  {
+    "id": "Q27",
+    "condition": "out_of_domain",
+    "query": "How much does the campus shuttle bus ticket to the international airport cost?",
+    "expected_source": null,
+    "expected_section": null,
+    "expected_keywords": []
+  },
+  {
+    "id": "Q28",
+    "condition": "out_of_domain",
+    "query": "Where can I purchase a monthly car parking permit for the campus garage?",
+    "expected_source": null,
+    "expected_section": null,
+    "expected_keywords": []
+  },
+  {
+    "id": "Q29",
+    "condition": "out_of_domain",
+    "query": "What are the admission requirements for the PhD program in Clinical Medicine?",
+    "expected_source": null,
+    "expected_section": null,
+    "expected_keywords": []
+  },
+  {
+    "id": "Q30",
+    "condition": "out_of_domain",
+    "query": "Can I bring my pet dog into the main university cafeteria?",
+    "expected_source": null,
+    "expected_section": null,
+    "expected_keywords": []
+  }
+]
